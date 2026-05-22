@@ -1,0 +1,32 @@
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+}
+
+.progress {
+  -webkit-appearance: none;
+  appearance: none;
+  flex: 1;
+  height: 8px;
+  border: none;
+  background: transparent;
+
+  &::-webkit-progress-bar {
+    background-color: #3b3b3b;
+    border-radius: 9999px;
+    overflow: hidden;
+  }
+
+  &::-webkit-progress-value {
+    background-color: #22a869;
+    border-radius: 9999px;
+    transition: width 0.3s ease;
+  }
+
+  &::-moz-progress-bar {
+    background-color: #22a869;
+    border-radius: 9999px;
+  }
+}
