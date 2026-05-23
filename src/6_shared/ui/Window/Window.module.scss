@@ -1,0 +1,22 @@
+.window {
+  height: 200px;
+  width: fit-content;
+  border: 2px solid #2eac79;
+  background-color: #181818;
+}
+
+.header {
+  position: relative;
+  height: 24px;
+  background-color: #2eac79;
+}
+
+.content {
+  padding: 4px;
+}
+
+.close {
+  position: absolute;
+  right: 1px;
+  top: 1px;
+}
