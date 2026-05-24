@@ -1,14 +1,11 @@
 <script setup lang="ts">
-import TaskList from '../../../3_widgets/taskList/ui/TaskList.vue';
-import Window from '../../../6_shared/ui/Window/Window.vue';
-
-
+import TaskList from '../../../3_widgets/taskList/ui/TaskList.vue'
+import CreateTask from '../../../4_features/task/create/ui/CreateTask.vue'
 </script>
 
 <template>
-    <div >
-        <!-- <TaskList /> -->
-       <Window></Window>
-    </div>
+  <div>
+    <TaskList />
+    <CreateTask></CreateTask>
+  </div>
 </template>
-

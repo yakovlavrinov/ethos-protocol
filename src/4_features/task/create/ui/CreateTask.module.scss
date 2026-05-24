@@ -1,0 +1,28 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  & div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+
+    & input {
+      background-color: #313131;
+    }
+
+    
+  }
+   & button {
+        padding: 8px;
+        background: #2eac7a71;
+        transition: all 0.3s;
+    }
+
+    & button:hover {
+        background: #2eac7aa2;
+    }
+ 
+}

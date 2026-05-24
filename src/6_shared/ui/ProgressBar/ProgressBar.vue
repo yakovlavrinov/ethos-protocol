@@ -14,7 +14,10 @@ const progressValue = computed(() => {
   return Math.min(Math.max(0, props.value), props.max)
 })
 
-const percent = computed(() => Math.round((progressValue.value / (props.max ?? 100)) * 100))
+const percent = computed(() => {
+  if (!props.max) return 0
+  return Math.round((progressValue.value / props.max) * 100)
+})
 </script>
 
 <template>

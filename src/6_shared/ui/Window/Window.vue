@@ -3,14 +3,13 @@ import { onMounted, onUnmounted, ref } from 'vue'
 import styles from './Window.module.scss'
 
 interface Props {
-  isOpen?: boolean
+  isOpen: boolean
+  onClose: () => void
   initialX?: number
   initialY?: number
 }
 
 const props = defineProps<Props>()
-
-const isOpen = ref<boolean>(props.isOpen)
 
 const windowRef = ref<HTMLDivElement | null>(null)
 
@@ -69,9 +68,6 @@ const stopDrag = () => {
   isDragging.value = false
 }
 
-const onClose = () => {
-  isOpen.value = false
-}
 
 onMounted(() => {
   if (windowRef.value) {
@@ -111,6 +107,6 @@ onUnmounted(() => {
         <img width="20" src="../../../6_shared/icons/close.svg" alt="close" />
       </button>
     </div>
-    <div :class="styles.content"><slot>123123332111123321</slot></div>
+    <div :class="styles.content"><slot></slot></div>
   </div>
 </template>
