@@ -8,4 +8,9 @@
   width: 400px;
   text-align: center;
   background-color: #313131;
+  padding: 0 8px;
+
+    white-space: nowrap;      // Запрещаем перенос на новую строку
+  overflow: hidden;         // Скрываем выходящий за пределы текст
+  text-overflow: ellipsis;  // Добавляем троеточие в конце
 }

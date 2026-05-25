@@ -15,9 +15,10 @@ const progressValue = computed(() => {
 })
 
 const percent = computed(() => {
-  if (!props.max) return 0
-  return Math.round((progressValue.value / props.max) * 100)
+  const result = Math.round((progressValue.value / props.max) * 100)
+  return isNaN(result) ? 0 : result
 })
+
 </script>
 
 <template>

@@ -1,7 +1,14 @@
 .input {
   width: 70px;
-  padding: 0 6px;
   text-align: center;
-  background-color: #313131;
-  
+}
+
+.readonly,
+.readonly:focus,
+.readonly:hover,
+.readonly:active {
+  outline: none;
+  box-shadow: none;
+  cursor: default;
+  pointer-events: none;
 }
